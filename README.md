@@ -26,13 +26,13 @@ Total: **8,924** lines of code across **117** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **7.6 / 10**
+Overall score: **7.4 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (2/10) — Found 1/5 approved changesets -- score normalized to 2
+- **Maintained** (4/10) — 0 commit(s) and 5 issue activity found in the last 90 days -- score normalized to 4
 - **Packaging** (-1/10) — packaging workflow not detected
-- **CII-Best-Practices** (2/10) — badge detected: InProgress
+- **Code-Review** (2/10) — Found 1/5 approved changesets -- score normalized to 2
 
 ## Source
 
@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 12,447 · **Forks**: 300 · **Open issues**: 720 · **Contributors**: 45
+- **Stars**: 12,448 · **Forks**: 300 · **Open issues**: 720 · **Contributors**: 45
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 0 | 5 | 0 | 1 | 0 |
-| last60d | 2026-10-11 | 0 | 0 | 5 | 2 | 2 | 0 |
-| 90d | 2026-09-11 | 0 | 0 | 6 | 2 | 3 | 0 |
-| last180d | 2026-06-13 | 0 | 11 | 7 | 7 | 8 | 56 |
-| 360d | 2025-12-15 | 10 | 69 | 7 | 65 | 15 | 315 |
-| last720d | 2024-12-20 | 23 | 259 | 7 | 293 | 35 | 1358 |
+| 30d | 2026-11-11 | 0 | 0 | 5 | 0 | 1 | 0 |
+| last60d | 2026-10-12 | 0 | 0 | 5 | 2 | 2 | 0 |
+| 90d | 2026-09-12 | 0 | 0 | 6 | 2 | 3 | 0 |
+| last180d | 2026-06-14 | 0 | 11 | 7 | 7 | 8 | 56 |
+| 360d | 2025-12-16 | 10 | 68 | 7 | 64 | 15 | 315 |
+| last720d | 2024-12-21 | 23 | 259 | 7 | 293 | 35 | 1255 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for mas lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T16:54:25Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T16:42:02Z._
