@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 12,450 · **Forks**: 303 · **Open issues**: 722 · **Contributors**: 45
+- **Stars**: 12,453 · **Forks**: 303 · **Open issues**: 722 · **Contributors**: 45
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 0 | 9 | 0 | 2 | 0 |
-| last60d | 2026-10-24 | 0 | 0 | 9 | 2 | 4 | 0 |
-| 90d | 2026-09-24 | 0 | 0 | 10 | 2 | 5 | 0 |
-| last180d | 2026-06-26 | 0 | 11 | 11 | 7 | 10 | 39 |
-| 360d | 2025-12-28 | 8 | 44 | 11 | 44 | 16 | 269 |
-| last720d | 2025-01-02 | 22 | 250 | 11 | 284 | 37 | 1211 |
+| 30d | 2026-11-24 | 0 | 0 | 9 | 0 | 2 | 0 |
+| last60d | 2026-10-25 | 0 | 0 | 9 | 2 | 4 | 0 |
+| 90d | 2026-09-25 | 0 | 0 | 10 | 2 | 5 | 0 |
+| last180d | 2026-06-27 | 0 | 11 | 11 | 7 | 10 | 39 |
+| 360d | 2025-12-29 | 6 | 43 | 11 | 42 | 16 | 269 |
+| last720d | 2025-01-03 | 22 | 248 | 11 | 283 | 37 | 1194 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for mas lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:38:42Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:44:33Z._
