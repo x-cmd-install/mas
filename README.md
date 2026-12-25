@@ -26,13 +26,13 @@ Total: **8,924** lines of code across **117** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **7.4 / 10**
+Overall score: **7.3 / 10**
 
 Lowest-scoring checks:
 
-- **Maintained** (4/10) — 0 commit(s) and 5 issue activity found in the last 90 days -- score normalized to 4
-- **Code-Review** (2/10) — Found 1/5 approved changesets -- score normalized to 2
+- **Maintained** (3/10) — 0 commit(s) and 4 issue activity found in the last 90 days -- score normalized to 3
 - **Packaging** (-1/10) — packaging workflow not detected
+- **Code-Review** (2/10) — Found 1/5 approved changesets -- score normalized to 2
 
 ## Source
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 0 | 9 | 0 | 2 | 0 |
-| last60d | 2026-10-25 | 0 | 0 | 9 | 2 | 4 | 0 |
-| 90d | 2026-09-25 | 0 | 0 | 10 | 2 | 5 | 0 |
-| last180d | 2026-06-27 | 0 | 11 | 11 | 7 | 10 | 39 |
-| 360d | 2025-12-29 | 6 | 43 | 11 | 42 | 16 | 269 |
-| last720d | 2025-01-03 | 22 | 248 | 11 | 283 | 37 | 1194 |
+| 30d | 2026-11-25 | 0 | 0 | 9 | 0 | 2 | 0 |
+| last60d | 2026-10-26 | 0 | 0 | 9 | 2 | 4 | 0 |
+| 90d | 2026-09-26 | 0 | 0 | 10 | 2 | 5 | 0 |
+| last180d | 2026-06-28 | 0 | 11 | 11 | 7 | 10 | 39 |
+| 360d | 2025-12-30 | 5 | 43 | 11 | 42 | 16 | 269 |
+| last720d | 2025-01-04 | 22 | 246 | 11 | 281 | 37 | 1189 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for mas lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:44:33Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T06:54:28Z._
