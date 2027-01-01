@@ -30,9 +30,9 @@ x install mas
 
 评分最低的几项:
 
-- **Maintained** (3/10) — 0 commit(s) and 4 issue activity found in the last 90 days -- score normalized to 3
-- **Packaging** (-1/10) — packaging workflow not detected
 - **Code-Review** (2/10) — Found 1/5 approved changesets -- score normalized to 2
+- **Packaging** (-1/10) — packaging workflow not detected
+- **Maintained** (2/10) — 0 commit(s) and 3 issue activity found in the last 90 days -- score normalized to 2
 
 ## 源代码
 
@@ -47,7 +47,7 @@ x install mas
 
 ## 流行度
 
-- **Star**: 12,458 · **Fork**: 304 · **开放 issue**: 724 · **贡献者**: 44
+- **Star**: 12,459 · **Fork**: 304 · **开放 issue**: 724 · **贡献者**: 44
 
 ## 累计统计
 
@@ -57,12 +57,12 @@ x install mas
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 0 | 7 | 0 | 4 | 0 |
-| last60d | 2026-11-01 | 0 | 0 | 11 | 2 | 5 | 0 |
-| 90d | 2026-10-02 | 0 | 0 | 12 | 2 | 6 | 0 |
-| last180d | 2026-07-04 | 0 | 11 | 13 | 7 | 12 | 39 |
-| 360d | 2026-01-05 | 5 | 41 | 13 | 40 | 18 | 253 |
-| last720d | 2025-01-10 | 21 | 245 | 13 | 280 | 39 | 1181 |
+| 30d | 2026-12-02 | 0 | 0 | 7 | 0 | 4 | 0 |
+| last60d | 2026-11-02 | 0 | 0 | 11 | 2 | 5 | 0 |
+| 90d | 2026-10-03 | 0 | 0 | 12 | 2 | 6 | 0 |
+| last180d | 2026-07-05 | 0 | 11 | 13 | 7 | 12 | 39 |
+| 360d | 2026-01-06 | 5 | 41 | 13 | 40 | 17 | 253 |
+| last720d | 2025-01-11 | 21 | 245 | 13 | 280 | 39 | 1181 |
 
 ## Release 资产
 
@@ -80,4 +80,4 @@ mas 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261231.yml` · 2026-12-31T07:16:51Z._
+_数据快照: `data/card/270101.yml` · 2027-01-01T07:35:29Z._

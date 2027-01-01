@@ -30,9 +30,9 @@ Overall score: **7.3 / 10**
 
 Lowest-scoring checks:
 
-- **Maintained** (3/10) — 0 commit(s) and 4 issue activity found in the last 90 days -- score normalized to 3
-- **Packaging** (-1/10) — packaging workflow not detected
 - **Code-Review** (2/10) — Found 1/5 approved changesets -- score normalized to 2
+- **Packaging** (-1/10) — packaging workflow not detected
+- **Maintained** (2/10) — 0 commit(s) and 3 issue activity found in the last 90 days -- score normalized to 2
 
 ## Source
 
@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 12,458 · **Forks**: 304 · **Open issues**: 724 · **Contributors**: 44
+- **Stars**: 12,459 · **Forks**: 304 · **Open issues**: 724 · **Contributors**: 44
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 0 | 7 | 0 | 4 | 0 |
-| last60d | 2026-11-01 | 0 | 0 | 11 | 2 | 5 | 0 |
-| 90d | 2026-10-02 | 0 | 0 | 12 | 2 | 6 | 0 |
-| last180d | 2026-07-04 | 0 | 11 | 13 | 7 | 12 | 39 |
-| 360d | 2026-01-05 | 5 | 41 | 13 | 40 | 18 | 253 |
-| last720d | 2025-01-10 | 21 | 245 | 13 | 280 | 39 | 1181 |
+| 30d | 2026-12-02 | 0 | 0 | 7 | 0 | 4 | 0 |
+| last60d | 2026-11-02 | 0 | 0 | 11 | 2 | 5 | 0 |
+| 90d | 2026-10-03 | 0 | 0 | 12 | 2 | 6 | 0 |
+| last180d | 2026-07-05 | 0 | 11 | 13 | 7 | 12 | 39 |
+| 360d | 2026-01-06 | 5 | 41 | 13 | 40 | 17 | 253 |
+| last720d | 2025-01-11 | 21 | 245 | 13 | 280 | 39 | 1181 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for mas lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:16:50Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:35:28Z._
